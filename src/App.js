@@ -76,8 +76,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/checkout" element={<Checkout cart={cart} />} />
-
-          </Routes>
+            </Routes>
         </div>
 
         {/* Cart Sidebar */}
@@ -209,23 +208,4 @@ function Home() {
  </div>
   );
 }
-
-function AboutCompany() {
-  return (
-    <div className="p-6 text-center">
-      <h2 className="text-3xl font-bold mb-4">About Us</h2>
-      <p className="text-lg">We are leading suppliers of eco-friendly non-woven bags.</p>
-    </div>
-  );
-}
-
-function ContactCompany() {
-  return (
-    <div className="p-6 text-center">
-      <h2 className="text-3xl font-bold mb-4">Contact Us</h2>
-      <p className="text-lg">Email: info@shekhzadabags.com | Phone: +91-9876543210</p>
-    </div>
-  );
-}
-
 export default App;
